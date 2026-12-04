@@ -1,0 +1,8 @@
+{
+  "name": "WordWise AI",
+  "description": "AI-Powered English Learning & Literacy Platform for Young Learners with synchronized audio reading, phonics spelling lab, and diagnostic writing feedback.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
